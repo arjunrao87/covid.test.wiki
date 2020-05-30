@@ -1,0 +1,4 @@
+- https://raw.githubusercontent.com/owid/covid-19-data/master/public/data/testing/covid-testing-all-observations.csv
+- https://ourworldindata.org/coronavirus-testing#download-the-data
+- https://docs.google.com/spreadsheets/d/13Vpjxr-whJhi4b7BvmL5T1CHrzdtDqOMAzFa6qzdEv4/edit#gid=0
+- https://ourworldindata.org/coronavirus-testing#about-the-dataset
